@@ -13,7 +13,16 @@
 
 ## 🌐 Live Site URL= https://life-loom-secure-insurance-platform.netlify.app/
 
-
+## 🛠️ Technologies Used
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- Tailwind CSS
+- JWT (JSON Web Token)
+- Stripe API
+- React Router
+- React Hook Form
 
 ## 🚀 Key Features
 
@@ -115,5 +124,38 @@ They can update personal information, change passwords, and manage their visibil
 Admins can reject user or agent applications with a customized reason or feedback.
 
 Rejected applicants can view the reason for rejection directly on their dashboard.
+
+## 📦 Dependencies
+- axios
+- express
+- mongoose
+- jsonwebtoken
+- bcryptjs
+- cors
+- dotenv
+- stripe
+- nodemailer
+- react-router-dom
+- react-hook-form
+## 🛠️ How to Run the Project Locally
+## 1. Clone the Repository
+git clone https://github.com/your-username/life_loom_secure_insurance_project.git
+cd life_loom_secure_insurance_project
+## 2. Install Backend Dependencies
+npm install
+## 3. Configure Environment Variables
+Create a .env file in the root folder and add:
+PORT=5000
+MONGODB_URI=your_mongodb_uri
+JWT_SECRET=your_jwt_secret
+STRIPE_SECRET_KEY=your_stripe_key
+EMAIL_USER=your_email
+EMAIL_PASS=your_email_password
+## 4. Start the Server
+npm run dev
+## 5. Start the Client (if separated)
+cd client
+npm install
+npm start
 
 
